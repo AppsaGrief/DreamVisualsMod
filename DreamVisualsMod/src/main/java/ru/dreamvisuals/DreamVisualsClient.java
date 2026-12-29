@@ -31,6 +31,9 @@ public class DreamVisualsClient implements ClientModInitializer {
         moduleManager.register(new KeystrokesModule());
         moduleManager.register(new CustomCrosshairModule());
         moduleManager.register(new InfoHudModule());
+        moduleManager.register(new AutoCommandModule());
+        moduleManager.register(new AutoEatModule());
+        moduleManager.register(new AutoSprintModule());
 
         // Info HUD on by default
         if (moduleManager.getModule("Info HUD") != null) {
